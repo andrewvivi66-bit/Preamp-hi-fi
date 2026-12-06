@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="22%" r="80%">
+      <stop offset="0%" stop-color="#2a303c" />
+      <stop offset="55%" stop-color="#12151c" />
+      <stop offset="100%" stop-color="#07080b" />
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#98a4b6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="silverCat" x1="96" y1="64" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#cfd8e5" />
+      <stop offset="100%" stop-color="#6b7484" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <rect x="10" y="10" width="492" height="492" rx="104" fill="none" stroke="url(#rimGrad)" stroke-width="4" />
+  <g transform="translate(88, 66) scale(5.25)">
+    <path d="M13 44C12 31 15 21 17 16L13 5L24 12C28 10.5 36 10.5 40 12L51 5L47 16C49 21 52 31 51 44C47 49 40 52 32 52C24 52 17 49 13 44Z" stroke="url(#silverCat)" stroke-width="2.6" stroke-linejoin="round" fill="rgba(218,228,242,0.08)" />
+    <path d="M22 28L27 29.5L22.5 32" stroke="url(#silverCat)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M42 28L37 29.5L41.5 32" stroke="url(#silverCat)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M29.5 35.5H34.5L32 38.5L29.5 35.5Z" fill="url(#silverCat)" />
+    <path d="M26 42C28.5 44 30.5 43.2 32 41.2C33.5 43.2 35.5 44 38 42" stroke="url(#silverCat)" stroke-width="2" stroke-linecap="round" />
+    <path d="M7 33L16 34.5M6 38.5L16 38M57 33L48 34.5M58 38.5L48 38" stroke="url(#silverCat)" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+  </g>
+  <text x="256" y="424" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="48" letter-spacing="18" fill="url(#silverCat)">AJPM</text>
+</svg>

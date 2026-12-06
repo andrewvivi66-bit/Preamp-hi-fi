@@ -1,0 +1,6 @@
+{
+  "name": "Remix Preamp Hi-Fi",
+  "description": "Reproductor de música móvil con preamplificador, ecualizador gráfico de 10 bandas, ecualizador paramétrico de 4 bandas, modo Hi-Res, karaoke y reproducción sin pausa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

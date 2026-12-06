@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgMask" cx="35%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#2a303c" />
+      <stop offset="55%" stop-color="#12151c" />
+      <stop offset="100%" stop-color="#07080b" />
+    </radialGradient>
+    <linearGradient id="silverMask" x1="120" y1="100" x2="392" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#cfd8e5" />
+      <stop offset="100%" stop-color="#6b7484" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for Android maskable icon -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bgMask)" />
+  <!-- Artwork kept comfortably inside central safe zone (15%+ margins) -->
+  <g transform="translate(124, 108) scale(4.1)">
+    <path d="M13 44C12 31 15 21 17 16L13 5L24 12C28 10.5 36 10.5 40 12L51 5L47 16C49 21 52 31 51 44C47 49 40 52 32 52C24 52 17 49 13 44Z" stroke="url(#silverMask)" stroke-width="2.6" stroke-linejoin="round" fill="rgba(218,228,242,0.08)" />
+    <path d="M22 28L27 29.5L22.5 32" stroke="url(#silverMask)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M42 28L37 29.5L41.5 32" stroke="url(#silverMask)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M29.5 35.5H34.5L32 38.5L29.5 35.5Z" fill="url(#silverMask)" />
+    <path d="M26 42C28.5 44 30.5 43.2 32 41.2C33.5 43.2 35.5 44 38 42" stroke="url(#silverMask)" stroke-width="2" stroke-linecap="round" />
+    <path d="M7 33L16 34.5M6 38.5L16 38M57 33L48 34.5M58 38.5L48 38" stroke="url(#silverMask)" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
+  </g>
+  <text x="256" y="388" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="38" letter-spacing="14" fill="url(#silverMask)">AJPM</text>
+</svg>

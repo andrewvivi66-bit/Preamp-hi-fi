@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "Preamp Hi‑Fi",
+  "short_name": "Preamp Hi‑Fi",
+  "description": "Reproductor Hi-Fi móvil y tablet con preamplificador, ecualizador de 10 bandas, paramétrico, StereoX y karaoke.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0b0c0f",
+  "background_color": "#07080b",
+  "categories": ["music", "audio", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
